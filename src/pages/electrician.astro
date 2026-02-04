@@ -1,0 +1,165 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Features from '~/components/widgets/Features.astro';
+import Content from '~/components/widgets/Content.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'Professional Electrical Websites | Showcase Services, Boost Local SEO, Get Booked Fast',
+  description: 'Professional electrical websites starting at £395. Showcase wiring, panels, inspections. Certified, insured, safe & quick. Claim your free website audit today.',
+  ignoreTitleTemplate: false,
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero Widget ******************* -->
+  <Hero
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Claim Free Audit',
+        href: 'https://calendly.com/cerebrius',
+        target: '_blank',
+      },
+    ]}
+  >
+    <Fragment slot="title">
+      Professional <span class="text-white drop-shadow-[0_0_12px_rgba(255,255,255,0.6)]">Electrical Websites</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Showcase services, boost local SEO, and get booked fast.
+    </Fragment>
+  </Hero>
+
+  <!-- What We Offer Section *************** -->
+  <Features
+    id="services"
+    tagline="What We Offer"
+    title="Complete Electrical Website Solutions"
+    subtitle="Everything you need to showcase your electrical services and convert visitors into customers."
+    items={[
+      {
+        title: 'Electrical Wiring',
+        description:
+          'Showcase your wiring expertise with detailed service descriptions, project galleries, and safety certifications.',
+        icon: 'tabler:plug',
+      },
+      {
+        title: 'Panel Upgrades',
+        description:
+          'Highlight your panel upgrade services with clear explanations of benefits and before/after project showcases.',
+        icon: 'tabler:circuit-switch-closed',
+      },
+      {
+        title: 'Electrical Inspections',
+        description:
+          'Promote your inspection services with scheduling tools and detailed information about what customers can expect.',
+        icon: 'tabler:checklist',
+      },
+      {
+        title: 'Emergency Electrical Service',
+        description:
+          'Make it easy for customers to contact you for emergency electrical issues with prominent call-to-action buttons.',
+        icon: 'tabler:bolt',
+      },
+      {
+        title: 'Residential & Commercial',
+        description:
+          'Clearly distinguish between your residential and commercial services to help customers find the right solution.',
+        icon: 'tabler:building',
+      },
+      {
+        title: 'Online Booking System',
+        description:
+          'Allow customers to book appointments directly through your website, reducing phone calls and missed opportunities.',
+        icon: 'tabler:calendar',
+      },
+    ]}
+  />
+
+  <!-- Trust Section **************** -->
+  <Content
+    isReversed
+    tagline="Why Choose Us"
+    title="Certified, Insured, Safe & Quick"
+    items={[
+      {
+        title: 'Fully Certified Electricians',
+        description:
+          'Display your certifications and licenses prominently to build trust. Show that you\'re qualified and professional.',
+      },
+      {
+        title: 'Fully Insured',
+        description:
+          'Highlight your insurance coverage to give customers peace of mind when hiring your services.',
+      },
+      {
+        title: 'Safety First Approach',
+        description:
+          'Emphasize your commitment to safety with dedicated sections about your safety protocols and training.',
+      },
+      {
+        title: 'Quick Response Times',
+        description:
+          'Showcase your fast response times and availability. Electrical issues can\'t wait - make it easy to contact you.',
+      },
+    ]}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight text-white sm:text-3xl mb-2">
+        Built for Electrical Contractors
+      </h3>
+      <p class="text-white/80">
+        Our electrical website templates are designed specifically for electricians. 
+        From routine maintenance to emergency repairs, we help you capture every opportunity 
+        and build trust with potential customers.
+      </p>
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-black"></div>
+    </Fragment>
+  </Content>
+
+  <!-- CTA Section ****************** -->
+  <CallToAction
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Claim Free Audit',
+        href: 'https://calendly.com/cerebrius',
+        target: '_blank',
+      },
+      {
+        variant: 'secondary',
+        text: 'Contact Us',
+        href: 'https://calendly.com/cerebrius',
+        target: '_blank',
+      },
+    ]}
+  >
+    <Fragment slot="title">
+      Ready to Get More Electrical Jobs?
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Get a free website audit and see how we can help you attract more customers and grow your electrical business.
+    </Fragment>
+  </CallToAction>
+</Layout>
+
+<script type="application/ld+json" is:inline>
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Electrical Services",
+  "description": "Professional electrical services including wiring, panel upgrades, and electrical inspections",
+  "serviceType": "Electrical",
+  "areaServed": {
+    "@type": "City",
+    "name": "Your City"
+  }
+}
+</script>

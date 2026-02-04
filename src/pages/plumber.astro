@@ -1,0 +1,163 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Features from '~/components/widgets/Features.astro';
+import Content from '~/components/widgets/Content.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'Affordable Plumbing Websites | 24/7-Ready Sites with Contact Forms & Reviews',
+  description: 'Professional plumbing websites starting at £395. Includes contact forms, service listings, reviews, and 24/7 availability. Licensed, insured, fast response. Get your free website audit today.',
+  ignoreTitleTemplate: false,
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero Widget ******************* -->
+  <Hero
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Get Free Website Audit',
+        href: 'https://calendly.com/cerebrius',
+        target: '_blank',
+      },
+    ]}
+  >
+    <Fragment slot="title">
+      Affordable <span class="text-white drop-shadow-[0_0_12px_rgba(255,255,255,0.6)]">Plumbing Websites</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      24/7-ready websites with contact forms, service lists & reviews.
+    </Fragment>
+  </Hero>
+
+  <!-- What We Offer Section *************** -->
+  <Features
+    id="services"
+    tagline="What We Offer"
+    title="Complete Plumbing Website Solutions"
+    subtitle="Everything you need to showcase your plumbing services and convert visitors into customers."
+    items={[
+      {
+        title: 'Leak Repair Services',
+        description:
+          'Showcase your emergency leak repair services with clear pricing and availability. Help customers find you when they need urgent help.',
+        icon: 'tabler:droplet',
+      },
+      {
+        title: 'Drain Cleaning',
+        description:
+          'Highlight your drain cleaning expertise with before/after photos and customer testimonials that build trust.',
+        icon: 'tabler:tools',
+      },
+      {
+        title: 'Pipe Installation',
+        description:
+          'Display your pipe installation services with detailed service descriptions and project galleries.',
+        icon: 'tabler:tool',
+      },
+      {
+        title: '24/7 Emergency Service',
+        description:
+          'Promote your round-the-clock availability with prominent call-to-action buttons and contact forms.',
+        icon: 'tabler:clock',
+      },
+      {
+        title: 'Service Area Coverage',
+        description:
+          'Clearly display your service areas with interactive maps and location-based content for better local SEO.',
+        icon: 'tabler:map-pin',
+      },
+      {
+        title: 'Customer Reviews',
+        description:
+          'Build credibility with a dedicated reviews section showcasing testimonials from satisfied customers.',
+        icon: 'tabler:star',
+      },
+    ]}
+  />
+
+  <!-- Trust Section **************** -->
+  <Content
+    isReversed
+    tagline="Why Choose Us"
+    title="Licensed, Insured, Fast Response"
+    items={[
+      {
+        title: 'Fully Licensed & Insured',
+        description:
+          'Display your credentials prominently to build trust with potential customers. Show that you\'re a professional, legitimate business.',
+      },
+      {
+        title: 'Fast Response Times',
+        description:
+          'Highlight your quick response times and availability. Customers need plumbers fast - make it easy for them to contact you.',
+      },
+      {
+        title: 'Local SEO Optimized',
+        description:
+          'Every page is optimized for local search so customers in your area can find you when they search for plumbing services.',
+      },
+      {
+        title: 'Mobile-Friendly Design',
+        description:
+          'Most customers search for plumbers on their phones. Your website will look perfect on any device.',
+      },
+    ]}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight text-white sm:text-3xl mb-2">
+        Built for Plumbing Businesses
+      </h3>
+      <p class="text-white/80">
+        Our plumbing website templates are designed specifically for the needs of plumbing contractors. 
+        From emergency service calls to scheduled maintenance, we help you capture every opportunity.
+      </p>
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-black"></div>
+    </Fragment>
+  </Content>
+
+  <!-- CTA Section ****************** -->
+  <CallToAction
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Get Free Website Audit',
+        href: 'https://calendly.com/cerebrius',
+        target: '_blank',
+      },
+      {
+        variant: 'secondary',
+        text: 'View Pricing',
+        href: '/#templates',
+      },
+    ]}
+  >
+    <Fragment slot="title">
+      Ready to Get More Plumbing Jobs?
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Get a free website audit and see how we can help you attract more customers and grow your plumbing business.
+    </Fragment>
+  </CallToAction>
+</Layout>
+
+<script type="application/ld+json" is:inline>
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Plumbing Services",
+  "description": "Professional plumbing services including leak repair, drain cleaning, and pipe installation",
+  "serviceType": "Plumbing",
+  "areaServed": {
+    "@type": "City",
+    "name": "Your City"
+  }
+}
+</script>

@@ -1,0 +1,102 @@
+---
+interface Props {
+  className?: string;
+}
+
+const { className = "" } = Astro.props;
+---
+
+<div class={`flex items-center gap-2 ${className}`}>
+  <svg
+    width="40"
+    height="40"
+    viewBox="0 0 100 100"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    class="text-white"
+  >
+    <defs>
+      <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+        <stop offset="50%" style="stop-color:#e0e0e0;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#c0c0c0;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    
+    {/* Shield outline - metallic gradient */}
+    <path
+      d="M50 10L85 25V58C85 76 68 90 50 90C32 90 15 76 15 58V25L50 10Z"
+      stroke="url(#shieldGradient)"
+      stroke-width="4.5"
+      fill="transparent"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    
+    {/* Head profile (brain/skull outline) - top section, facing right */}
+    <path
+      d="M38 30C38 26 42 24 45 26C48 24 52 26 52 30C52 34 50 37 47 36C44 37 42 34 38 30Z"
+      stroke="url(#shieldGradient)"
+      stroke-width="3"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    {/* Head contour line */}
+    <path
+      d="M38 30Q40 28 42 30Q44 28 45 30Q46 28 48 30Q50 28 52 30"
+      stroke="url(#shieldGradient)"
+      stroke-width="2.5"
+      fill="none"
+      stroke-linecap="round"
+    />
+    
+    {/* Three horizontal wavy lines - brain waves */}
+    <path
+      d="M32 48Q37 52 42 48Q47 52 52 48Q57 52 62 48Q67 52 68 48"
+      stroke="url(#shieldGradient)"
+      stroke-width="2.5"
+      fill="none"
+      stroke-linecap="round"
+    />
+    <path
+      d="M32 56Q37 60 42 56Q47 60 52 56Q57 60 62 56Q67 60 68 56"
+      stroke="url(#shieldGradient)"
+      stroke-width="2.5"
+      fill="none"
+      stroke-linecap="round"
+    />
+    <path
+      d="M32 64Q37 68 42 64Q47 68 52 64Q57 68 62 64Q67 68 68 64"
+      stroke="url(#shieldGradient)"
+      stroke-width="2.5"
+      fill="none"
+      stroke-linecap="round"
+    />
+    
+    {/* DNA double helix - bottom section */}
+    <path
+      d="M35 72Q40 76 45 74Q50 76 55 74Q60 76 65 72"
+      stroke="url(#shieldGradient)"
+      stroke-width="2.5"
+      fill="none"
+      stroke-linecap="round"
+    />
+    {/* Helix connecting lines */}
+    <path
+      d="M38 74L42 78M52 74L48 78"
+      stroke="url(#shieldGradient)"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+    <path
+      d="M40 76L44 80M50 76L46 80"
+      stroke="url(#shieldGradient)"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+  </svg>
+  <span class="text-lg font-semibold text-white tracking-tight whitespace-nowrap">
+    CEREBRIUS <span class="font-light">TECH</span>
+  </span>
+</div>

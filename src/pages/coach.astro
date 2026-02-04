@@ -1,0 +1,161 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Features from '~/components/widgets/Features.astro';
+import Content from '~/components/widgets/Content.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+
+const metadata = {
+  title: 'Consulting & Coaching Websites | Personal Brand Sites with Lead Magnets & Calendar Booking',
+  description: 'Professional coaching and consulting websites starting at £395. Includes lead capture, testimonials, booking tools. Works with Mailchimp, Calendly, and more. Start your free website audit today.',
+  ignoreTitleTemplate: false,
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero Widget ******************* -->
+  <Hero
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Start My Free Website Audit',
+        href: 'https://calendly.com/cerebrius',
+        target: '_blank',
+      },
+    ]}
+  >
+    <Fragment slot="title">
+      Consulting & <span class="text-white drop-shadow-[0_0_12px_rgba(255,255,255,0.6)]">Coaching Websites</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Personal brand sites with lead magnets & calendar booking.
+    </Fragment>
+  </Hero>
+
+  <!-- What We Offer Section *************** -->
+  <Features
+    id="services"
+    tagline="What We Offer"
+    title="Complete Coaching Website Solutions"
+    subtitle="Everything you need to build your personal brand, capture leads, and book clients."
+    items={[
+      {
+        title: 'Lead Capture Forms',
+        description:
+          'Capture visitor information with strategically placed lead magnets, free resources, and newsletter signups.',
+        icon: 'tabler:mail',
+      },
+      {
+        title: 'Client Testimonials',
+        description:
+          'Showcase success stories and testimonials from satisfied clients to build credibility and trust.',
+        icon: 'tabler:message-circle',
+      },
+      {
+        title: 'Calendar Booking Integration',
+        description:
+          'Let clients book consultations directly through your website with integrated Calendly or similar booking tools.',
+        icon: 'tabler:calendar',
+      },
+      {
+        title: 'Service Packages',
+        description:
+          'Display your coaching packages, programs, and pricing in a clear, professional format that converts.',
+        icon: 'tabler:package',
+      },
+      {
+        title: 'Blog & Resources',
+        description:
+          'Share your expertise through a blog section that positions you as a thought leader in your niche.',
+        icon: 'tabler:article',
+      },
+      {
+        title: 'Email Marketing Integration',
+        description:
+          'Seamlessly integrate with Mailchimp, ConvertKit, or other email platforms to nurture your leads.',
+        icon: 'tabler:mail-forward',
+      },
+    ]}
+  />
+
+  <!-- Trust Section **************** -->
+  <Content
+    isReversed
+    tagline="Why Choose Us"
+    title="Works with Mailchimp, Calendly & More"
+    items={[
+      {
+        title: 'Email Marketing Ready',
+        description:
+          'Built-in integration with popular email marketing platforms like Mailchimp, ConvertKit, and more.',
+      },
+      {
+        title: 'Calendar Booking Tools',
+        description:
+          'Seamlessly connect with Calendly, Acuity, or other booking systems to automate your scheduling.',
+      },
+      {
+        title: 'Lead Magnet Support',
+        description:
+          'Easy-to-use forms and download pages for lead magnets like free guides, checklists, and resources.',
+      },
+      {
+        title: 'Personal Brand Focus',
+        description:
+          'Designed specifically for coaches and consultants who need to build trust and showcase their expertise.',
+      },
+    ]}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight text-white sm:text-3xl mb-2">
+        Built for Coaches & Consultants
+      </h3>
+      <p class="text-white/80">
+        Our coaching website templates are designed specifically for personal brands. 
+        From lead capture to client booking, we help you build your online presence 
+        and grow your coaching business with tools that actually work.
+      </p>
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-black"></div>
+    </Fragment>
+  </Content>
+
+  <!-- CTA Section ****************** -->
+  <CallToAction
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Start My Free Website Audit',
+        href: 'https://calendly.com/cerebrius',
+        target: '_blank',
+      },
+      {
+        variant: 'secondary',
+        text: 'Book a Consultation',
+        href: 'https://calendly.com/cerebrius',
+        target: '_blank',
+      },
+    ]}
+  >
+    <Fragment slot="title">
+      Ready to Grow Your Coaching Business?
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Get a free website audit and see how we can help you build your personal brand, capture more leads, and book more clients.
+    </Fragment>
+  </CallToAction>
+</Layout>
+
+<script type="application/ld+json" is:inline>
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Coaching & Consulting Services",
+  "description": "Professional coaching and consulting services with lead capture and booking tools",
+  "serviceType": "Coaching"
+}
+</script>
